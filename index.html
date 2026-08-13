@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>결혼식에 초대합니다 - 고양희 가문의 성스러운 연</title>
+    <!-- Open Graph for KakaoTalk & SMS preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="결혼식에 초대합니다">
+    <meta property="og:description" content="2026년 8월 13일 목요일 오후 6시, 노블발렌티 삼성점">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+
+        :root {
+            --bg-color: #fcf9f6;
+            --card-bg: #ffffff;
+            --primary: #8c6d62;
+            --primary-light: #f4ede8;
+            --primary-dark: #5c443b;
+            --accent: #c5a059;
+            --text-dark: #2c2c2c;
+            --text-muted: #767676;
+            --border-color: #f0e8e1;
+            --subway-9: #bdb092;
+            --subway-2: #33a948;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Gowun Batang', 'Noto Sans KR', serif;
+            background-color: #eef1f5;
+            color: var(--text-dark);
+            line-height: 1.7;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+        }
+
+        .mobile-container {
+            width: 100%;
+            max-width: 440px;
+            background-color: var(--bg-color);
+            min-height: 100vh;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            position: relative;
+            overflow-x: hidden;
+            padding-bottom: 60px;
+        }
+
+        /* Decorative Header */
+        .header {
+            text-align: center;
+            padding: 45px 25px 20px;
+            background: linear-gradient(180deg, #f7f1eb 0%, var(--bg-color) 100%);
+        }
+
+        .header-sub {
+            font-size: 0.85rem;
+            letter-spacing: 4px;
+            color: var(--primary);
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .header-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            letter-spacing: -0.5px;
+            margin-bottom: 12px;
+        }
+
+        .header-date {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+        }
+
+        /* Illustration Card */
+        .illustration-card {
+            margin: 15px 20px 30px;
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 25px 15px;
+            box-shadow: 0 4px 20px rgba(140, 109, 98, 0.08);
+            border: 1px solid var(--border-color);
+            text-align: center;
+        }
+
+        .illustration-svg {
+            width: 100%;
+            max-width: 280px;
+            height: auto;
+            margin: 0 auto;
+            display: block;
+        }
+
+        .couple-names {
+            margin-top: 20px;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            letter-spacing: 2px;
+        }
+
+        .couple-names span {
+            font-size: 0.9rem;
+            color: var(--accent);
+            margin: 0 8px;
+        }
+
+        /* Divider */
+        .divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 35px 0;
+            color: var(--accent);
+            font-size: 0.8rem;
+        }
+
+        .divider::before, .divider::after {
+            content: '';
+            height: 1px;
+            width: 50px;
+            background-color: #e5d7cb;
+            margin: 0 15px;
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 0 25px 35px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 1.15rem;
+            color: var(--primary-dark);
+            margin-bottom: 25px;
+            position: relative;
+            font-weight: 700;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 24px;
+            height: 2px;
+            background-color: var(--accent);
+            margin: 8px auto 0;
+        }
+
+        /* Invitation Content */
+        .invitation-text {
+            text-align: center;
+            font-size: 0.95rem;
+            color: #4a4a4a;
+            line-height: 2.1;
+            word-break: keep-all;
+        }
+
+        .family-sign {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            padding: 12px;
+            background-color: var(--primary-light);
+            border-radius: 12px;
+        }
+
+        /* Info Grid */
+        .info-card {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 22px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+            border: 1px solid var(--border-color);
+            margin-bottom: 25px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 14px;
+        }
+
+        .info-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-label {
+            width: 70px;
+            font-weight: bold;
+            color: var(--primary);
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+
+        .info-value {
+            font-size: 0.92rem;
+            color: var(--text-dark);
+            font-family: 'Noto Sans KR', sans-serif;
+            font-weight: 400;
+        }
+
+        /* Calendar Widget */
+        .calendar-box {
+            background-color: var(--card-bg);
+            border-radius: 16px;
+            padding: 20px;
+            border: 1px solid var(--border-color);
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .calendar-header {
+            font-weight: bold;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 6px;
+            font-family: 'Noto Sans KR', sans-serif;
+            font-size: 0.85rem;
+        }
+
+        .cal-day-head {
+            font-weight: bold;
+            color: var(--text-muted);
+            padding-bottom: 6px;
+        }
+
+        .cal-day-head.sun { color: #d9534f; }
+        .cal-day-head.sat { color: #0275d8; }
+
+        .cal-date {
+            padding: 8px 0;
+            border-radius: 50%;
+            color: var(--text-dark);
+        }
+
+        .cal-date.sun { color: #d9534f; }
+        .cal-date.sat { color: #0275d8; }
+
+        .cal-date.target {
+            background-color: var(--primary);
+            color: #ffffff !important;
+            font-weight: bold;
+            box-shadow: 0 2px 8px rgba(140, 109, 98, 0.4);
+        }
+
+        .d-day-badge {
+            margin-top: 15px;
+            display: inline-block;
+            background-color: var(--primary-light);
+            color: var(--primary-dark);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+
+        /* Buttons & Actions */
+        .btn-group {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 12px;
+            border-radius: 10px;
+            font-size: 0.88rem;
+            font-weight: 500;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .btn-secondary {
+            background-color: #f0ece9;
+            color: var(--primary-dark);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .btn-full {
+            grid-column: span 2;
+        }
+
+        /* Map Section */
+        .map-box {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 15px;
+            border: 1px solid var(--border-color);
+            margin-bottom: 20px;
+        }
+
+        .map-preview {
+            background-color: #f0f0f0;
+            height: 160px;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-image: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)), url('https://api.iconify.design/gis:map.svg');
+            background-size: cover;
+            border: 1px dashed #ccc;
+            color: var(--text-dark);
+            text-align: center;
+            padding: 15px;
+        }
+
+        .map-preview p {
+            font-family: 'Noto Sans KR', sans-serif;
+            font-size: 0.85rem;
+            margin-top: 8px;
+            color: var(--text-muted);
+        }
+
+        /* Transportation Details */
+        .trans-group {
+            margin-top: 15px;
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+
+        .trans-item {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 12px;
+            border: 1px solid var(--border-color);
+        }
+
+        .trans-title {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--primary-dark);
+            margin-bottom: 8px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            color: white;
+            font-weight: normal;
+        }
+
+        .badge-subway { background-color: #8a7366; }
+        .badge-bus { background-color: #5b8a72; }
+
+        .trans-detail {
+            font-size: 0.85rem;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 6px;
+        }
+
+        .trans-detail:last-child {
+            margin-bottom: 0;
+        }
+
+        .bus-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            margin-top: 4px;
+        }
+
+        .bus-tag {
+            font-size: 0.75rem;
+            padding: 2px 6px;
+            border-radius: 4px;
+            background-color: #f0f0f0;
+            color: #333;
+        }
+
+        .bus-tag.gan { background-color: #e3f2fd; color: #1565c0; }
+        .bus-tag.ji { background-color: #e8f5e9; color: #2e7d32; }
+        .bus-tag.jik { background-color: #fbe9e7; color: #d84315; }
+
+        /* Toast notification */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background-color: rgba(44, 44, 44, 0.9);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 0.85rem;
+            font-family: 'Noto Sans KR', sans-serif;
+            transition: transform 0.3s ease;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            background-color: #f7f3ee;
+        }
+    </style>
+</head>
+<body>
+
+<div class="mobile-container">
+    <!-- Header -->
+    <header class="header">
+        <div class="header-sub">WEDDING INVITATION</div>
+        <h1 class="header-title">결혼식에 초대합니다</h1>
+        <div class="header-date">2026. 08. 13. THU PM 6:00</div>
+    </header>
+
+    <!-- Custom Illustration Section -->
+    <div class="illustration-card">
+        <!-- Embedded High Quality Vector SVG Illustration of Bride & Groom -->
+        <svg class="illustration-svg" viewBox="0 0 300 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Background Soft Circle -->
+            <circle cx="150" cy="150" r="130" fill="#F7EDE5"/>
+            <circle cx="150" cy="150" r="115" stroke="#E5D3C5" stroke-width="1.5" stroke-dasharray="4 4"/>
+            
+            <!-- Floral Decorative Arch Top -->
+            <path d="M 80,80 Q 150,40 220,80" stroke="#C5A059" stroke-width="1.5" fill="none"/>
+            <circle cx="150" cy="53" r="4" fill="#C5A059"/>
+            <circle cx="120" cy="60" r="3" fill="#D4B67B"/>
+            <circle cx="180" cy="60" r="3" fill="#D4B67B"/>
+            <circle cx="95" cy="73" r="2.5" fill="#E2C99B"/>
+            <circle cx="205" cy="73" r="2.5" fill="#E2C99B"/>
+
+            <!-- Groom Illustration (Left/Center) -->
+            <!-- Hair -->
+            <path d="M 105 110 C 105 95, 135 95, 135 110 C 135 115, 105 115, 105 110 Z" fill="#4A3B32"/>
+            <!-- Face -->
+            <path d="M 108 110 C 108 128, 132 128, 132 110 Z" fill="#FCEBE1"/>
+            <!-- Suit & Collar -->
+            <path d="M 92 145 L 110 128 L 130 128 L 148 145 L 145 220 L 95 220 Z" fill="#3D4A59"/>
+            <path d="M 112 128 L 120 150 L 128 128 Z" fill="#FFFFFF"/> <!-- Shirt -->
+            <path d="M 118 135 L 122 135 L 121 148 L 119 148 Z" fill="#8C6D62"/> <!-- Bowtie/Tie -->
+
+            <!-- Bride Illustration (Right/Center) -->
+            <!-- Veil Soft Outer -->
+            <path d="M 160 100 C 145 140, 150 210, 215 220 C 220 180, 205 110, 185 100 Z" fill="#FFFFFF" opacity="0.6"/>
+            <!-- Hair -->
+            <path d="M 160 112 C 160 98, 190 98, 190 112 C 190 122, 160 122, 160 112 Z" fill="#5A4033"/>
+            <circle cx="175" cy="100" r="8" fill="#5A4033"/> <!-- Bun -->
+            <!-- Face -->
+            <path d="M 163 112 C 163 128, 187 128, 187 112 Z" fill="#FFF0E6"/>
+            <!-- Dress -->
+            <path d="M 158 142 C 165 132, 185 132, 192 142 L 205 220 L 145 220 Z" fill="#FFFFFF"/>
+            <path d="M 163 138 C 170 145, 180 145, 187 138" stroke="#E8D5C8" stroke-width="1.5" fill="none"/>
+            
+            <!-- Bouquet in hands -->
+            <circle cx="150" cy="165" r="9" fill="#E8B4B8"/>
+            <circle cx="144" cy="161" r="6" fill="#F3D1D5"/>
+            <circle cx="156" cy="162" r="6" fill="#D8A7B1"/>
+            <circle cx="150" cy="171" r="5" fill="#A8C3A8"/>
+            <path d="M 150 176 L 150 185" stroke="#7A9A7A" stroke-width="2"/>
+
+            <!-- Heart Symbol Floating above -->
+            <path d="M 150 82 C 150 78, 144 75, 140 79 C 136 83, 144 90, 150 94 C 156 90, 164 83, 160 79 C 156 75, 150 78, 150 82 Z" fill="#D98A8A"/>
+
+            <!-- Bottom Garland Details -->
+            <path d="M 70,230 Q 150,250 230,230" stroke="#C5A059" stroke-width="1" fill="none"/>
+            <text x="150" y="260" font-family="'Gowun Batang', serif" font-size="14" fill="#8C6D62" text-anchor="middle" letter-spacing="3">GROOM &amp; BRIDE</text>
+        </svg>
+
+        <div class="couple-names">
+            신랑 <span>&amp;</span> 신부
+        </div>
+    </div>
+
+    <!-- Invitation Letter -->
+    <section class="section">
+        <h2 class="section-title">모시는 글</h2>
+        <div class="invitation-text">
+            <p>초대합니다.</p>
+            <br>
+            <p>녹음이 푸르른 8월, 저희 딸이</p>
+            <p>평생을 함께할 소중한 인연을 만나</p>
+            <p>믿음과 사랑으로 한 가정을 이루게 되었습니다.</p>
+            <br>
+            <p>새로운 출발을 시작하는 두 사람의 앞날을</p>
+            <p>따뜻한 마음으로 축복해 주시면</p>
+            <p>더 없는 기쁨으로 간직하겠습니다.</p>
+            <br>
+            <p>바쁘시더라도 부디 참석하시어</p>
+            <p>자리를 빛내 주시기 바랍니다.</p>
+        </div>
+
+        <div class="family-sign">
+            고양희 가족 올림
+        </div>
+    </section>
+
+    <div class="divider">✦</div>
+
+    <!-- Date & Location Summary -->
+    <section class="section">
+        <h2 class="section-title">예식 안내</h2>
+        
+        <div class="info-card">
+            <div class="info-item">
+                <div class="info-label">일시</div>
+                <div class="info-value">2026년 8월 13일 목요일 오후 6시</div>
+            </div>
+            <div class="info-item">
+                <div class="info-label">장소</div>
+                <div class="info-value"><strong>노블발렌티 삼성점</strong><br>서울 강남구 봉은사로 637</div>
+            </div>
+        </div>
+
+        <!-- Calendar -->
+        <div class="calendar-box">
+            <div class="calendar-header">2026년 8월</div>
+            <div class="calendar-grid">
+                <div class="cal-day-head sun">일</div>
+                <div class="cal-day-head">월</div>
+                <div class="cal-day-head">화</div>
+                <div class="cal-day-head">수</div>
+                <div class="cal-day-head">목</div>
+                <div class="cal-day-head">금</div>
+                <div class="cal-day-head sat">토</div>
+
+                <!-- Calendar Days for August 2026 (Aug 1 is Saturday) -->
+                <div></div><div></div><div></div><div></div><div></div><div></div><div class="cal-date sat">1</div>
+                <div class="cal-date sun">2</div><div class="cal-date">3</div><div class="cal-date">4</div><div class="cal-date">5</div><div class="cal-date">6</div><div class="cal-date">7</div><div class="cal-date sat">8</div>
+                <div class="cal-date sun">9</div><div class="cal-date">10</div><div class="cal-date">11</div><div class="cal-date">12</div><div class="cal-date target">13</div><div class="cal-date">14</div><div class="cal-date sat">15</div>
+                <div class="cal-date sun">16</div><div class="cal-date">17</div><div class="cal-date">18</div><div class="cal-date">19</div><div class="cal-date">20</div><div class="cal-date">21</div><div class="cal-date sat">22</div>
+                <div class="cal-date sun">23</div><div class="cal-date">24</div><div class="cal-date">25</div><div class="cal-date">26</div><div class="cal-date">27</div><div class="cal-date">28</div><div class="cal-date sat">29</div>
+                <div class="cal-date sun">30</div><div class="cal-date">31</div>
+            </div>
+            <div class="d-day-badge">예식일: 2026년 8월 13일 (목) 18:00</div>
+        </div>
+    </section>
+
+    <div class="divider">✦</div>
+
+    <!-- Location & Transportation -->
+    <section class="section">
+        <h2 class="section-title">오시는 길</h2>
+
+        <div class="map-box">
+            <div class="map-preview">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#8c6d62" stroke-width="2">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                    <circle cx="12" cy="9" r="2.5"/>
+                </svg>
+                <strong style="margin-top:6px; color:var(--primary-dark);">노블발렌티 삼성점</strong>
+                <p>서울 강남구 봉은사로 637</p>
+            </div>
+            <div class="btn-group">
+                <a href="https://pcmap.place.naver.com/place/12390329/home?entry=bmp&from=PLACE_AD&n_ad_group_type=10&n_query=%EC%98%88%EC%8B%9D%EC%9E%A5&from=map&fromPanelNum=2&timestamp=202608130937&locale=ko&svcName=map_pcv5&searchText=%EC%98%88%EC%8B%9D%EC%9E%A5" target="_blank" class="btn btn-primary btn-full">
+                    🗺️ 네이버 지도로 열기
+                </a>
+                <button onclick="copyAddress()" class="btn btn-secondary btn-full">
+                    📋 주소 복사하기
+                </button>
+            </div>
+        </div>
+
+        <div class="trans-group">
+            <!-- Subway -->
+            <div class="trans-item">
+                <div class="trans-title">
+                    <span class="badge badge-subway">지하철</span> 지하철 이용 안내
+                </div>
+                <div class="trans-detail">
+                    <strong>• 9호선 봉은사역:</strong> 4번 출구 도보 3분 거리
+                </div>
+                <div class="trans-detail">
+                    <strong>• 2호선 삼성역:</strong> 7번 출구 연계 버스 이용<br>
+                    - 마을버스: <span class="bus-tag">강남01</span> (승차 정류장 번호: 23923)<br>
+                    - 지선버스: <span class="bus-tag ji">3417</span> (승차 정류장 번호: 23194)
+                </div>
+            </div>
+
+            <!-- Bus -->
+            <div class="trans-item">
+                <div class="trans-title">
+                    <span class="badge badge-bus">버스</span> 버스 이용 안내
+                </div>
+                <div class="trans-detail">
+                    <strong>• 정류소:</strong> 봉은사역 3번 출구, 삼성1파출소 (정류소번호: 23192)
+                </div>
+                <div class="trans-detail">
+                    <strong>• 간선버스:</strong>
+                    <div class="bus-tags">
+                        <span class="bus-tag gan">143</span>
+                        <span class="bus-tag gan">146</span>
+                        <span class="bus-tag gan">301</span>
+                        <span class="bus-tag gan">343</span>
+                        <span class="bus-tag gan">345</span>
+                        <span class="bus-tag gan">401</span>
+                    </div>
+                </div>
+                <div class="trans-detail" style="margin-top:6px;">
+                    <strong>• 지선버스:</strong>
+                    <div class="bus-tags">
+                        <span class="bus-tag ji">2413</span>
+                        <span class="bus-tag ji">2415</span>
+                        <span class="bus-tag ji">3217</span>
+                        <span class="bus-tag ji">3414</span>
+                        <span class="bus-tag ji">4318</span>
+                    </div>
+                </div>
+                <div class="trans-detail" style="margin-top:6px;">
+                    <strong>• 직행버스:</strong>
+                    <div class="bus-tags">
+                        <span class="bus-tag jik">9407</span>
+                        <span class="bus-tag jik">9507</span>
+                        <span class="bus-tag jik">9607</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Share Section -->
+    <section class="section" style="padding-bottom: 20px;">
+        <div class="btn-group">
+            <button onclick="shareLink()" class="btn btn-outline btn-full" style="padding: 14px; font-weight: bold;">
+                🔗 청첩장 링크 공유하기
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>고양희 가족 결혼식 청첩장</p>
+        <p style="margin-top: 4px; opacity: 0.7;">소중한 시간을 함께해 주셔서 감사합니다.</p>
+    </footer>
+</div>
+
+<!-- Toast Notification -->
+<div id="toast" class="toast">주소가 복사되었습니다.</div>
+
+<script>
+    function copyAddress() {
+        const address = "서울 강남구 봉은사로 637";
+        navigator.clipboard.writeText(address).then(() => {
+            showToast("주소가 클립보드에 복사되었습니다.");
+        }).catch(() => {
+            showToast("서울 강남구 봉은사로 637");
+        });
+    }
+
+    function shareLink() {
+        if (navigator.share) {
+            navigator.share({
+                title: '결혼식에 초대합니다',
+                text: '2026년 8월 13일 18시 노블발렌티 삼성점 - 고양희 가족 올림',
+                url: window.location.href,
+            }).catch(() => {});
+        } else {
+            navigator.clipboard.writeText(window.location.href).then(() => {
+                showToast("청첩장 링크가 복사되었습니다.");
+            });
+        }
+    }
+
+    function showToast(msg) {
+        const toast = document.getElementById("toast");
+        toast.innerText = msg;
+        toast.classList.add("show");
+        setTimeout(() => {
+            toast.classList.remove("show");
+        }, 2500);
+    }
+</script>
+
+</body>
+</html>
